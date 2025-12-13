@@ -1,0 +1,12 @@
+id: health-ingestion
+namespace: revguard
+
+description: |
+  RevGuard customer health ingestion workflow.
+  Orchestrates AI agents for customer health analysis,
+  risk scoring, and summarisation.
+
+tasks:
+  - id: log_start
+    type: io.kestra.plugin.core.log.Log
+    message: "RevGuard workflow OK – customer health ingestion running"
